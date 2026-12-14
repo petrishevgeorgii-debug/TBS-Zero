@@ -121,3 +121,7 @@ dialog img{max-height:80vh;object-fit:contain}
   .credits tr{margin:1em 0;border-bottom:1px solid var(--line)}
 }
 @media(prefers-reduced-motion:reduce){.gallery img{transition:none}}
+@media(max-width:480px){
+  .actions .links{display:grid;grid-template-columns:1fr 1fr;width:100%;gap:3px 12px}
+  .actions .links a:nth-child(even){text-align:right}
+}

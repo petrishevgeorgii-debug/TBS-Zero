@@ -1,4 +1,4 @@
-[English](README.md) · [**Русский**](README.ru.md)　／　[Титры](CREDITS.md) · [Контрольные суммы](SHA256SUMS)
+[English](README.md) · [**Русский**](README.ru.md)　／　[Сайт мода](https://petrishevgeorgii-debug.github.io/TBS-Zero/ru.html) · [Титры](CREDITS.md) · [Контрольные суммы](SHA256SUMS)
 
 # The Broken Script 0.0.0 (Unofficial)
 
@@ -6,7 +6,7 @@
 
 **0.9 Beta**　·　Планируемый выход **29 декабря 2026 года**　·　Одиночный хоррор для Minecraft Java
 
-[**Скачать 0.9 Beta**](https://github.com/petrishevgeorgii-debug/TBS-Zero/releases/download/v0.9.0-beta/TBS-Zero-0.9-Beta.zip) · [Трейлер загружается](https://github.com/petrishevgeorgii-debug/TBS-Zero/releases/tag/v0.9.0-beta) · [Вики загружается](https://github.com/petrishevgeorgii-debug/TBS-Zero/releases/tag/v0.9.0-beta) · [Все файлы релиза](https://github.com/petrishevgeorgii-debug/TBS-Zero/releases/tag/v0.9.0-beta)
+[**Скачать 0.9 Beta**](https://github.com/petrishevgeorgii-debug/TBS-Zero/releases/download/v0.9.0-beta/TBS-Zero-0.9-Beta.zip) · [Трейлер](https://github.com/petrishevgeorgii-debug/TBS-Zero/releases/download/v0.9.0-beta/TBS-Zero-0.9-Beta-Official-Trailer.mp4) · [Вики загружается](https://github.com/petrishevgeorgii-debug/TBS-Zero/releases/tag/v0.9.0-beta) · [Все файлы релиза](https://github.com/petrishevgeorgii-debug/TBS-Zero/releases/tag/v0.9.0-beta)
 
 ```text
 18:07:00  west_0 left the game

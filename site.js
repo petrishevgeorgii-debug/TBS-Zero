@@ -1,15 +1,5 @@
 'use strict';
 
-// The portable preview lives beside dist. Once deployed, every release link is absolute.
-if (location.protocol === 'file:') {
-  for (const link of document.querySelectorAll('a[href^="https://github.com/"]')) {
-    if (!link.href.includes(['GITHUB_OWNER','GITHUB_REPO'].join('/'))) continue;
-    if (link.href.includes('/releases/download/')) link.href = '../dist/' + link.href.split('/').pop();
-    else if (link.href.includes('/releases/tag/')) link.href = '../dist/';
-    else link.href = document.documentElement.lang === 'ru' ? 'README.ru.md' : 'README.md';
-  }
-}
-
 for (const link of document.querySelectorAll('.langs a')) {
   link.addEventListener('click', () => { link.hash = location.hash; });
 }
